@@ -9,6 +9,6 @@ SMACCS principal dictates separating our style.CSS into a few different files:
 
 **Module.css** is a reusable, modular element in the design. The SMACSS documentation sees modules as the majority of your elements and thus doesn’t require that you prefix them but you could do so if you choose.
 
-**State.css** is used for the variations possible for each element (e.g. active, inactive, expanded, hidden). These are prefixed with is-, e.g. is-active, is-inactive, is-expanded, is-hidden or are via pseudo-classes such as :hover and :focus or media queries.
+**State.css** is used for the variations possible for each element (active, inactive, expanded, hidden). These are prefixed with pseudo-classes such as :hover and :focus or media queries.
 
-Theme.css is similar to state but defines how modules and layouts will look. It is more applicable for larger sites with shared elements that look different throughout. You would add theme variations on a per page or per section basis.
+**Theme.css** is similar to state but defines how modules and layouts will look. It is more applicable for larger sites with shared elements that look different throughout. You would add theme variations on a per page or per section basis.
